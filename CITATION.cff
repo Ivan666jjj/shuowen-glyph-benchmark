@@ -10,7 +10,7 @@ authors:
 version: "0.1.0"
 date-released: "2026-10-19"
 license: "MIT"
-repository-code: "https://github.com/Ivan666jjj/shuowen-glyph-benchmark"
+repository-code: "https://github.com/han-dh/shuowen-glyph-benchmark"
 keywords:
   - "数字人文"
   - "说文解字"
