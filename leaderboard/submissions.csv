@@ -1,0 +1,8 @@
+date,model,org,task,setting,seeds,metric,value,std,human_rated,evidence_url,submitted_by
+2026-10-19,deepseek-chat,DeepSeek,form,40-round,5,guess_accuracy,0.575,0.053,no,results/leaderboard.md,Ivan666jjj
+2026-10-19,deepseek-chat,DeepSeek,form,1000-round-prompt-optimized,1,guess_accuracy,0.805,,no,results/leaderboard.md,Ivan666jjj
+2026-10-19,qwen3.8-flash,Alibaba,form,deepseek-made-40-round,5,guess_accuracy,0.600,0.025,no,results/leaderboard.md,Ivan666jjj
+2026-10-19,deepseek-chat,DeepSeek,form,qwen-made-40-round,5,guess_accuracy,0.635,0.049,no,results/leaderboard.md,Ivan666jjj
+2026-10-19,glm-5.3,Zhipu,form,deepseek-made-40-round,5,guess_accuracy,0.500,0.043,no,results/leaderboard.md,Ivan666jjj
+2026-10-19,deepseek-chat,DeepSeek,interpret,keyword-hit,1,keyword_hit,0.970,,no,results/leaderboard.md,Ivan666jjj
+2026-10-19,qwen3.8-max,Alibaba,interpret,llm-judge-only,1,human_score_0_5,4.40,0.953,no,results/leaderboard.md,Ivan666jjj

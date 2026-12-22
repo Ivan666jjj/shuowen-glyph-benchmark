@@ -8,6 +8,9 @@
 一套可复用的评测流程，用来检验“AI 造出来的字形是否承载意义”。
 本目录是从《说文》部首造字实验中抽出来的最小可复现版本。
 
+**最新结果与提交入口**：见 [`results/leaderboard.md`](results/leaderboard.md) 与 [`leaderboard/README.md`](leaderboard/README.md)（开 PR / Issue 即可提交模型成绩）。
+**人类评分**：释字任务的独立人类评分正在招募中；评分标准与流程见 `leaderboard/README.md`，空白评分表见 [`templates/human_rating_sheet_blank.csv`](templates/human_rating_sheet_blank.csv)。LLM judge 分数仅作代理，不等于人类评分。
+
 ## 任务
 
 | 任务 | 输入 | 输出 | 指标 |
@@ -98,7 +101,7 @@ python3 scripts/llm_judge.py
 | 1000 轮造字 | 猜义 0.619；带提示词优化 0.805 |
 | 5 seeds（40 轮） | 0.575 ± 0.053 |
 | 跨模型（3 对 × 5 seeds） | DS→千问 0.600±0.025；千问→DS 0.635±0.049；DS→GLM 0.500±0.043 |
-| 释字（100 字） | 关键词命中 0.970；LLM judge #1 3.95/5、#2 4.40/5（相关 0.755）；**人类评分待填** |
+| 释字（100 字） | 关键词命中 0.970；LLM judge #1 3.95/5、#2 4.40/5（相关 0.755）；**人类评分招募中（见 leaderboard）** |
 | RSA / CKA | 0.313 / 0.108 |
 | 互信息（初/中/终） | 0.62 / 0.58 / 0.42 |
 | 整字表义一致性 | 0.896 |
